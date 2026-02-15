@@ -1,0 +1,49 @@
+test_empty_jwks (test_server.TestEdgeCases)
+Test JWKS response with no valid keys ... ok
+test_multiple_valid_keys (test_server.TestEdgeCases)
+Test JWKS with multiple valid keys ... ok
+test_generate_key_pair (test_server.TestJWKSServer)
+Test key pair generation and storage ... ok
+test_get_jwks_response (test_server.TestJWKSServer)
+Test JWKS response format ... ok
+test_get_key_by_kid (test_server.TestJWKSServer)
+Test key retrieval by kid ... ok
+test_get_nonexistent_key (test_server.TestJWKSServer)
+Test retrieval of non-existent key ... ok
+test_get_valid_keys (test_server.TestJWKSServer)
+Test filtering of valid keys ... ok
+test_issue_token_fails_without_expired_key (test_server.TestJWKSServer)
+Test that expired token fails without expired key ... ok
+test_issue_token_fails_without_valid_key (test_server.TestJWKSServer)
+Test that token issuance fails without valid key ... ok
+test_issue_token_with_expired_key (test_server.TestJWKSServer)
+Test JWT issuance with expired key ... ok
+test_issue_token_with_valid_key (test_server.TestJWKSServer)
+Test JWT issuance with valid key ... ok
+test_server_initialization (test_server.TestJWKSServer)
+Test server initializes empty ... ok
+test_expired_jwt_has_past_expiry (test_server.TestJWTValidation)
+Test that expired JWT has exp in past ... ok
+test_jwt_contains_kid_in_header (test_server.TestJWTValidation)
+Test that JWT contains kid in header ... ok
+test_jwt_contains_required_claims (test_server.TestJWTValidation)
+Test that JWT contains required claims ... ok
+test_jwt_structure (test_server.TestJWTValidation)
+Test that issued JWT has correct structure ... ok
+test_valid_jwt_has_future_expiry (test_server.TestJWTValidation)
+Test that valid JWT has exp in future ... ok
+test_jwk_format (test_server.TestKeyPair)
+Test JWK format output ... ok
+test_key_expiry_detection (test_server.TestKeyPair)
+Test is_expired() method ... ok
+test_key_pair_generation (test_server.TestKeyPair)
+Test that KeyPair generates valid RSA keys ... ok
+test_key_pair_has_unique_kid (test_server.TestKeyPair)
+Test that each KeyPair has unique kid ... ok
+test_concurrent_key_generation (test_server.TestThreadSafety)
+Test that concurrent key generation is safe ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 5.314s
+
+OK
